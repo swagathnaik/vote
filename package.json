@@ -1,0 +1,15 @@
+{
+  "name": "decentralized-voting-system",
+  "version": "1.0.0",
+  "description": "Secure Decentralized Voting System using Blockchain",
+  "private": true,
+  "scripts": {
+    "install:all": "cd blockchain && npm install && cd ../client && npm install && cd ../server && npm install",
+    "chain": "cd blockchain && npx hardhat node",
+    "deploy": "cd blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "compile": "cd blockchain && npx hardhat compile",
+    "test": "cd blockchain && npx hardhat test",
+    "client": "cd client && npm run dev",
+    "server": "cd server && node index.js"
+  }
+}
